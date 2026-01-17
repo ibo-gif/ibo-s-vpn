@@ -1,0 +1,13 @@
+# Buildozer requirements for Python 3
+# Format: package==version
+
+cython==0.29.36
+kivy==2.2.1
+requests==2.31.0
+Pillow==10.0.0
+
+# Android specific
+android
+
+# Optional for better UI
+kivy-garden==0.1.5

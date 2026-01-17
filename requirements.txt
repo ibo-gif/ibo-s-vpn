@@ -1,0 +1,5 @@
+pyinstaller==5.13.2
+kivy==2.2.1
+kivy-garden==0.1.5
+Pillow==10.0.0
+requests==2.31.0
